@@ -17,7 +17,7 @@
 <meta name="twitter:description" content="Benchmark tracking carved into marble and basalt. Ranks computed locally, per-scenario targets, weekly plaque. No login.">
 <meta name="twitter:image" content="https://digitals06.github.io/kairos-site/assets/app-overview-basalt-v060.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Kairos","applicationCategory":"GameApplication","operatingSystem":"Windows 10/11","softwareVersion":"0.6.1","license":"https://opensource.org/licenses/MIT","author":{"@type":"Person","name":"Digitals06"},"downloadUrl":"https://github.com/Digitals06/kairos/releases","offers":{"@type":"Offer","price":"0"},"description":"A desktop companion for KovaaK's FPS Aim Trainer, carved into marble and basalt: benchmark tracking, locally-computed ranks, custom benchmarks with your own rank rules, per-scenario targets for the next tier, personal scenario goals, a weekly plaque with a plays-per-day calendar and a grind coach."}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Kairos","applicationCategory":"GameApplication","operatingSystem":"Windows 10/11","softwareVersion":"0.7.0","license":"https://opensource.org/licenses/MIT","author":{"@type":"Person","name":"Digitals06"},"downloadUrl":"https://github.com/Digitals06/kairos/releases","offers":{"@type":"Offer","price":"0"},"description":"A desktop companion for KovaaK's FPS Aim Trainer, carved into marble and basalt: benchmark tracking, locally-computed ranks, custom benchmarks with your own rank rules, per-scenario targets for the next tier, personal scenario goals, a weekly plaque with a plays-per-day calendar and a grind coach."}
 </script>
 <script>
 /* Theme first — follows the OS unless the reader has chosen. */
@@ -442,7 +442,7 @@ footer a{font-family:var(--font-display); font-size:11.5px; letter-spacing:.1em;
       <a class="btn btn-accent" href="https://github.com/Digitals06/kairos/releases" target="_blank" rel="noopener">↓ Download kairos.exe</a>
       <a class="btn" href="https://github.com/Digitals06/kairos" target="_blank" rel="noopener">View source on GitHub</a>
     </div>
-    <div class="badges"><span id="rel-ver" title="Latest GitHub release">v0.6.1</span><span id="rel-dl" title="total kairos.exe downloads, all releases">↓ 207</span><span>Rust</span><span>Tauri v2</span><span>Svelte 5</span><span>Chart.js</span><span>SQLite · local-first</span><span>MIT</span></div>
+    <div class="badges"><span id="rel-ver" title="Latest GitHub release">v0.7.0</span><span id="rel-dl" title="total kairos.exe downloads, all releases">↓ 209</span><span>Rust</span><span>Tauri v2</span><span>Svelte 5</span><span>Chart.js</span><span>SQLite · local-first</span><span>MIT</span></div>
     <figure class="hero-shot tablet rv">
       <picture><source srcset="assets/app-overview-basalt-v060.webp" type="image/webp"><img src="assets/app-overview-basalt-v060.png" alt="Kairos overview in the basalt theme — weekly plaque with the plays-per-day calendar, grind coach and the stoa of benchmark cards"></picture>
       <figcaption><strong>The temple at night — basalt theme</strong>The weekly plaque with the new plays-per-day calendar beneath it, the grind coach and the stoa of benchmark families. The window is frameless — a close quits by default, or keep it watching in the tray if you opt in.<span class="shot-ver">captured from v0.6.0 · Nov 2026</span></figcaption>
@@ -604,8 +604,17 @@ cd ..\src-tauri
 
   <section id="roadmap">
     <h2 class="sec">Roadmap <em>— πορεία</em></h2>
-    <p class="lead">Shipped when done and verified. No dates.<small>Tracked in <a href="https://github.com/Digitals06/kairos/blob/main/ROADMAP.md" target="_blank" rel="noopener">ROADMAP.md</a> — later candidates (taskbar jump list, localization) stay unscoped until picked.</small></p>
+    <p class="lead">Shipped when done and verified. No dates.<small>Tracked in <a href="https://github.com/Digitals06/kairos/blob/main/ROADMAP.md" target="_blank" rel="noopener">ROADMAP.md</a> — later candidates (localization) stay unscoped until picked.</small></p>
     <div class="rm-grid">
+      <div class="rm shipped rv">
+        <h3>v0.7.0 <span class="tag">SHIPPED</span></h3>
+        <ul>
+          <li class="done">Local-day counts — weekly, streak and calendar follow the day you played, not UTC</li>
+          <li class="done">Taskbar jump list — right-click the icon for Launch KovaaK's and your three favourite benchmarks</li>
+          <li class="done">Single-instance launch flags — a jump-list click reuses the running app and opens that benchmark</li>
+          <li class="done">Custom-bench score history — the Score history chart and All scenarios view work on local benches</li>
+        </ul>
+      </div>
       <div class="rm shipped rv">
         <h3>v0.6.0 <span class="tag">SHIPPED</span></h3>
         <ul>
